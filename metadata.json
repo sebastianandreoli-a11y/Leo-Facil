@@ -1,0 +1,8 @@
+
+{
+  "name": "LeoFácil - Contador de Lectura",
+  "description": "Una aplicación colorida y divertida para que los niños midan su velocidad de lectura (palabras por minuto) con perfiles personalizados y seguimiento de progreso.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
